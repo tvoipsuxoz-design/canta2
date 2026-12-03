@@ -1,0 +1,10 @@
+meta:
+  environment: node
+  toolchain:
+    name: node
+    version: 20
+
+run:
+  persistenceMount: /data
+  containerPort: 3000
+  command: npm start 
